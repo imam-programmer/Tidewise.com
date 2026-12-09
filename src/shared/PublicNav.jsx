@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import PublicNavLink from "@/mockData/PublicNavLink.json"
+import { Menu, X } from "lucide-react";
 
 
 export default function PublicNav() {
@@ -62,27 +63,17 @@ export default function PublicNav() {
             {/* Mobile menu button */}
             <button
               type="button"
-              aria-label={open ? "Close menu" : "Open menu"}
-              aria-expanded={open}
-              aria-controls="mobile-menu"
-              onClick={() => setOpen((v) => !v)}
+              onClick={() => setOpen(!open)}
               className="inline-flex h-9 w-9 items-center justify-center rounded-md text-slate-700 hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-teal-600 md:hidden cursor-pointer"
             >
-              <svg
-                viewBox="0 0 24 24"
-                className="h-5 w-5"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2"
-                strokeLinecap="round"
-                aria-hidden="true"
-              >
+          
                 {open ? (
-                  <path d="M6 6l12 12M18 6L6 18" />
-                ) : (
-                  <path d="M4 7h16M4 12h16M4 17h16" />
+                    <X /> 
+                ) 
+                : ( 
+                     <Menu /> 
                 )}
-              </svg>
+        
             </button>
           </div>
         </div>

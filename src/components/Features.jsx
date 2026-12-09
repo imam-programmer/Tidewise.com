@@ -7,38 +7,7 @@ import {
   Bell,
 } from "lucide-react";
 import features from "../mockData/PublicFeaturesData.json";
-// const features = [
-//   {
-//     icon: "FolderKanban",
-//     title: "Project boards",
-//     text: "Move work from to do to done with a simple kanban board and progress bars.",
-//   },
-//   {
-//     icon: FileText,
-//     title: "Smart invoices",
-//     text: "Create clean invoices in seconds and send them with one click.",
-//   },
-//   {
-//     icon: Clock,
-//     title: "Time tracking",
-//     text: "Track hours per project and turn them into billable amounts automatically.",
-//   },
-//   {
-//     icon: Users,
-//     title: "Client manager",
-//     text: "Keep every client, project and payment history in one place.",
-//   },
-//   {
-//     icon: BarChart3,
-//     title: "Income reports",
-//     text: "See monthly income and which clients bring in the most revenue.",
-//   },
-//   {
-//     icon: Bell,
-//     title: "Payment reminders",
-//     text: "Late invoice? Tidewise reminds your client so you do not have to.",
-//   },
-// ];
+
 
 export default function Features() {
   return (

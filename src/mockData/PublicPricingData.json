@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Starter",
+    "desc": "For people just getting started.",
+    "monthly": 0,
+    "yearly": 0,
+    "features": ["3 active projects", "Basic invoices", "Email support"],
+    "cta": "Start free",
+    "href": "/signup",
+    "popular": false
+  },
+  {
+    "name": "Studio",
+    "desc": "For busy solo freelancers.",
+    "monthly": 12,
+    "yearly": 10,
+    "features": [
+      "Unlimited projects",
+      "Payment reminders",
+      "Time tracking",
+      "Income reports"
+    ],
+    "cta": "Choose Studio",
+    "href": "/signup",
+    "popular": true
+  },
+  {
+    "name": "Agency",
+    "desc": "For small teams and studios.",
+    "monthly": 29,
+    "yearly": 24,
+    "features": [
+      "Everything in Studio",
+      "Team seats",
+      "Client portal",
+      "Priority support"
+    ],
+    "cta": "Talk to us",
+    "href": "#contact",
+    "popular": false
+  }
+]

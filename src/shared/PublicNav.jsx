@@ -66,14 +66,14 @@ export default function PublicNav() {
               onClick={() => setOpen(!open)}
               className="inline-flex h-9 w-9 items-center justify-center rounded-md text-slate-700 hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-teal-600 md:hidden cursor-pointer"
             >
-          
-                {open ? (
-                    <X /> 
-                ) 
-                : ( 
-                     <Menu /> 
+
+              {open ? (
+                <X />
+              )
+                : (
+                  <Menu />
                 )}
-        
+
             </button>
           </div>
         </div>

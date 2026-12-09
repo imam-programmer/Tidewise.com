@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Sara Ahmed",
+    "role": "Freelance designer",
+    "initials": "SA",
+    "color": "bg-amber-brand text-deep",
+    "text": "I used to chase clients for weeks. With Tidewise reminders, most invoices get paid before I even think about them."
+  },
+  {
+    "name": "Rafi Hasan",
+    "role": "Web developer",
+    "initials": "RH",
+    "color": "bg-teal-brand text-white",
+    "text": "The project board and invoices live in one place now. I save at least three hours every week."
+  },
+  {
+    "name": "Nadia Khan",
+    "role": "Content strategist",
+    "initials": "NK",
+    "color": "bg-deep text-white",
+    "text": "Clean, fast and simple. My clients even compliment how professional my invoices look."
+  }
+]

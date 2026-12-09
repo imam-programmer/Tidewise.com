@@ -1,2 +1,8 @@
 @import "tailwindcss";
 
+@theme {
+  --color-teal-brand: #0b8f8c;
+  --color-deep: #0d2b2e;
+  --color-amber-brand: #f5a524;
+  --color-soft: #e6f5f4;
+}

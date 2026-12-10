@@ -2,7 +2,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { Check } from "lucide-react";
-import plans from "@/mockData/PublicPricingData.json"
+import plans from "@/data/PublicPricingData.json"
 
 export default function Pricing() {
   const [yearly, setYearly] = useState(false);

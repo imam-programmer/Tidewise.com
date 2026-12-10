@@ -1,5 +1,5 @@
 import Link from "next/link";
-import PublicHeroStats from "@/mockData/PublicHeroStats.json"
+import PublicHeroStats from "@/data/PublicHeroStats.json"
 
 
 export default function Hero() {

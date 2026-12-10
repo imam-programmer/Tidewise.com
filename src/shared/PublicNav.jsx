@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import PublicNavLink from "@/mockData/PublicNavLink.json"
+import PublicNavLink from "@/data/PublicNavLink.json"
 import { Menu, X } from "lucide-react";
 
 

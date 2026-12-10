@@ -6,7 +6,7 @@ import {
   BarChart3,
   Bell,
 } from "lucide-react";
-import features from "../mockData/PublicFeaturesData.json";
+import features from "@/data/PublicFeaturesData.json";
 
 
 export default function Features() {

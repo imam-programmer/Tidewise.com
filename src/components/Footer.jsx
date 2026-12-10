@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import columns from "@/mockData/FooterLInkData.json"
+import columns from "@/data/FooterLInkData.json"
 
 
 export default function Footer() {

@@ -1,5 +1,5 @@
 import { Star } from "lucide-react";
-import reviews from "@/mockData/ReviewData.json";
+import reviews from "@/data/ReviewData.json";
 
 
 export default function Testimonials() {

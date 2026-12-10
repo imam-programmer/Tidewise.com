@@ -7,7 +7,6 @@ export default function Testimonials() {
     <section id="customers" className="scroll-mt-20 py-20">
       <div className="mx-auto max-w-7xl px-6">
         <div className="mx-auto max-w-2xl text-center">
-
           <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-deep sm:text-4xl">
             Loved by freelancers everywhere
           </h2>
@@ -23,10 +22,11 @@ export default function Testimonials() {
               key={r.name}
               className="flex flex-col rounded-2xl border border-slate-200 bg-white p-7 transition hover:-translate-y-1 hover:shadow-xl"
             >
-              {/* Stars */}
+
+              {/*this is for Stars icons*/}
               <div className="flex gap-1 text-amber-brand" aria-label="5 out of 5 stars">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} size={18} fill="currentColor" />
+                { Array.from({ length: 5 }, (i, k) => (
+                  <Star key={k} size={18} fill="currentColor" />
                 ))}
               </div>
 

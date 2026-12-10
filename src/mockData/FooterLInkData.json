@@ -1,0 +1,25 @@
+[
+  {
+    "title": "Product",
+    "links": [
+      { "label": "Features", "href": "#features" },
+      { "label": "Pricing", "href": "#pricing" },
+      { "label": "Customers", "href": "#customers" }
+    ]
+  },
+  {
+    "title": "Company",
+    "links": [
+      { "label": "About", "href": "/about" },
+      { "label": "Blog", "href": "/blog" },
+      { "label": "Contact", "href": "#contact" }
+    ]
+  },
+  {
+    "title": "Legal",
+    "links": [
+      { "label": "Privacy", "href": "/privacy" },
+      { "label": "Terms", "href": "/terms" }
+    ]
+  }
+]

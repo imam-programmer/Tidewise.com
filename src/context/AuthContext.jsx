@@ -43,6 +43,7 @@ export function AuthProvider({ children }) {
   // return: { ok: true } ba { ok: false, error: "..." }
   const signup = (name, email, password) => {
     const users = readUsers();
+    console.log(users)
     const exists =
       email === DEMO_USER.email || users.some((u) => u.email === email);
     if (exists) return { ok: false, error: "This email is already registered." };
@@ -52,6 +53,7 @@ export function AuthProvider({ children }) {
     saveSession(newUser);
     return { ok: true };
   };
+
 
   const login = (email, password) => {
     const found = [DEMO_USER, ...readUsers()].find(

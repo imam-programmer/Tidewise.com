@@ -3,8 +3,9 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useAuth } from "@/context/AuthContext";
-import AuthShell from "@/components/public/AuthShell";
+
 import Input from "@/components/ui/Input";
+import AuthShell from "@/components/public_view/AuthShell";
 
 export default function SignupPage() {
   const { user, loading, signup } = useAuth();

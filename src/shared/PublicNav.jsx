@@ -48,7 +48,7 @@ export default function PublicNav() {
           {/* Right: auth actions */}
           <div className="flex items-center gap-4 md:gap-6">
             <Link
-              href="/sign-in"
+              href="/signup"
               className="hidden rounded text-[15px] font-medium text-[#4a6361] transition-colors hover:text-slate-900 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-teal-600 sm:block"
             >
               Sign in

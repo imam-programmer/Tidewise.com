@@ -1,41 +1,20 @@
-// app/(public)/login/page.jsx
 "use client";
-import { useEffect, useState } from "react";
+import {  useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useAuth } from "@/context/AuthContext";
 
 import Input from "@/components/ui/Input";
 import AuthShell from "@/components/public_view/AuthShell";
 
 export default function LoginPage() {
-  const { user, loading, login } = useAuth();
+
   const router = useRouter();
   const [errors, setErrors] = useState({});
 
-  // Already login thakle dashboard-e pathao
-  useEffect(() => {
-    if (!loading && user) router.replace("/dashboard");
-  }, [user, loading, router]);
 
-  const onSubmit = (e) => {
-    e.preventDefault();
-    const form = new FormData(e.currentTarget);
-    const email = form.get("email").trim();
-    const password = form.get("password");
 
-    const next = {};
-    if (!/^\S+@\S+\.\S+$/.test(email)) next.email = "Enter a valid email address.";
-    if (!password) next.password = "Password is required.";
-    if (Object.keys(next).length) return setErrors(next);
 
-    const res = login(email, password);
-    if (!res.ok) return setErrors({ form: res.error });
-
-    router.push("/dashboard");
-  };
-
-  if (loading || user) return null;
+ 
 
   return (
     <AuthShell
@@ -50,7 +29,7 @@ export default function LoginPage() {
         </>
       }
     >
-      <form onSubmit={onSubmit} noValidate className="space-y-5">
+      <form  noValidate className="space-y-5">
         {errors.form && (
           <p role="alert" className="rounded-xl bg-rose-50 px-4 py-3 text-sm text-rose-brand">
             {errors.form}
@@ -80,12 +59,6 @@ export default function LoginPage() {
         >
           Sign in
         </button>
-
-        {/* Demo account */}
-        <div className="rounded-xl bg-soft px-4 py-3 text-sm text-slate-600">
-          <p className="font-semibold text-deep">Demo account</p>
-          <p>demo@tidewise.app / 123456</p>
-        </div>
       </form>
     </AuthShell>
   );

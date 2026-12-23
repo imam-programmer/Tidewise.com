@@ -1,20 +1,13 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
-import { useAuth } from "@/context/AuthContext";
-
 import Input from "@/components/ui/Input";
 import AuthShell from "@/components/public_view/AuthShell";
 
 export default function SignupPage() {
-  const { user, loading, signup } = useAuth();
-  const router = useRouter();
   const [errors, setErrors] = useState({});
 
-  useEffect(() => {
-    if (!loading && user) router.replace("/dashboard");
-  }, [user, loading, router]);
+
 
   const onSubmit = (e) => {
     e.preventDefault();
@@ -31,13 +24,11 @@ export default function SignupPage() {
     if (confirm !== password) next.confirm = "Passwords do not match.";
     if (Object.keys(next).length) return setErrors(next);
 
-    const res = signup(name, email, password);
-    if (!res.ok) return setErrors({ form: res.error });
-
-    router.push("/dashboard");
+  
+  
   };
 
-  if (loading || user) return null;
+
 
   return (
     <AuthShell

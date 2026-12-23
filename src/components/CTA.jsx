@@ -6,7 +6,7 @@ export default function CTA() {
       <div className="relative mx-auto max-w-6xl overflow-hidden rounded-3xl bg-linear-to-br from-teal-brand to-deep px-8 py-16 text-center text-white sm:px-16">
         {/* Decorative circles */}
         <span className="pointer-events-none absolute -bottom-16 -right-16 h-56 w-56 rounded-full bg-amber-brand opacity-90" />
-        <span className="pointer-events-none absolute bottom-10 right-14 h-24 w-24 rounded-full border-[14px] border-white/25" />
+        <span className="pointer-events-none absolute bottom-10 right-14 h-24 w-24 rounded-full border-14 border-white/25" />
 
         <div className="relative">
           <h2 className="mx-auto max-w-2xl text-3xl font-extrabold tracking-tight sm:text-4xl">

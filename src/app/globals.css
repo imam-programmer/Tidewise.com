@@ -7,8 +7,16 @@
   --color-soft: #e6f5f4;
   --color-rose-brand: #f0675c;
   --font-sans: var(--font-manrope), system-ui, sans-serif;
+  --color-tide-300: #8fb3ae;
+  --color-tide-200: #bcd3cf;
+  --color-tide-100: #d9e8e5;
+  --color-tide-800: #183b3b;
+  --color-tide-900: #0f2d2d;
+  --color-tide-accent: #1d9a8b;
 }
-
+.container {
+  max-width: 100%;
+}
 html {
   scroll-behavior: smooth;
 }

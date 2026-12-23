@@ -1,6 +1,11 @@
-import React from 'react'
+import "../globals.css";
 
-const layout = ({children}) => {
+export const metadata = {
+  title: "Tidewise",
+  description: "Studio dashboard",
+};
+
+ const layout = ({children}) => {
   return (
     <div>{children}</div>
   )

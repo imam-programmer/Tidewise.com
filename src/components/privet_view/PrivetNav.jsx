@@ -16,7 +16,7 @@ function BellIcon() {
   );
 }
 
-export default function PrivetNav() {
+export default function PrivetNav({buttonText}) {
   return (
     <header className="flex h-16 items-center justify-between gap-4 border-b border-slate-200 bg-white px-6">
       <div className="relative w-full max-w-xs">
@@ -39,7 +39,7 @@ export default function PrivetNav() {
           type="button"
           className="h-10 whitespace-nowrap rounded-lg bg-[#f5a623] px-4 text-sm font-bold text-amber-950 transition hover:bg-[#e8961a] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-600 focus-visible:ring-offset-2"
         >
-          + New invoice
+          + {buttonText}
         </button>
 
         <button

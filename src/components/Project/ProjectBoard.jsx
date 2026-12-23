@@ -111,7 +111,7 @@ export default function ProjectBoard() {
               handleDragEnd();
             }}
             className={[
-              "min-h-[220px] rounded-2xl bg-teal-50 p-3 transition",
+              "min-h-55 rounded-2xl bg-teal-50 p-3 transition",
               overStage === stage.id ? "ring-2 ring-teal-600/60" : "ring-0",
             ].join(" ")}
           >

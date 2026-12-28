@@ -29,11 +29,11 @@ export default function PricingPage() {
               key={plan.name}
               className={`flex flex-col rounded-2xl p-4 ${
                 plan.popular
-                  ? "border-2 border-[#0b8f8c] bg-[#e6f4f3]"
+                  ? "border-2 border-teal-brand bg-[#e6f4f3]"
                   : "border border-gray-200"
               }`}
             >
-              {plan.popular && <p className="mb-1 font-bold text-[#0b8f8c]">Most popular</p>}
+              {plan.popular && <p className="mb-1 font-bold text-teal-brand">Most popular</p>}
               <h2 className="text-[#6b7f84]">{plan.name}</h2>
               <p className="my-2 text-3xl font-bold">{plan.price}</p>
               <ul className="mb-4 space-y-1 text-[15px] text-[#6b7f84]">
@@ -43,9 +43,9 @@ export default function PricingPage() {
               </ul>
               <button
                 type="button"
-                className={`w-full rounded-xl border py-2.5 font-semibold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0b8f8c] ${
+                className={`w-full rounded-xl border py-2.5 font-semibold focus-visible:outline focus-visible:outline-offset-2 focus-visible:outline-[#0b8f8c] ${
                   plan.popular
-                    ? "border-[#0b8f8c] bg-[#0b8f8c] text-white hover:bg-[#097a78]"
+                    ? "border-teal-brand bg-teal-brand text-white hover:bg-[#097a78]"
                     : "border-gray-200 hover:bg-gray-50"
                 }`}
               >

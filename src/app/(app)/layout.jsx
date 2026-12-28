@@ -1,13 +1,20 @@
+import Sidebar from "@/components/privet_view/Sidebar";
 import "../globals.css";
+import DashboardShell from "@/components/Project/DashboardShell";
 
 export const metadata = {
   title: "Tidewise",
   description: "Studio dashboard",
 };
 
- const layout = ({children}) => {
+const layout = ({ children }) => {
   return (
-    <div>{children}</div>
+    <div>
+      <DashboardShell>
+        {children}
+      </DashboardShell>
+    </div>
+
   )
 }
 

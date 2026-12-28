@@ -6,7 +6,7 @@ export const metadata = { title: "Clients · Tidewise" };
 
 export default function ClientsPage() {
   return (
-    <DashboardShell>
+    <>
       <div>
         <h1 className="text-[22px] font-bold tracking-tight text-tide-900">Clients</h1>
         <p className="mt-1 text-sm text-slate-500">The people and teams you work with.</p>
@@ -17,6 +17,6 @@ export default function ClientsPage() {
           <ClientCard key={c.id} {...c} />
         ))}
       </div>
-    </DashboardShell>
+    </>
   );
 }

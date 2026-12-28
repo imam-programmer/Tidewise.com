@@ -9,9 +9,9 @@ import DueThisWeek from "@/components/Dashboard/DueThisWeek";
 export default function Home() {
   return (
     <div className="flex min-h-screen bg-slate-50">
-      <Sidebar />
+      {/* <Sidebar /> */}
       <div className="flex min-w-0 flex-1 flex-col">
-        <PrivetNav />
+        {/* <PrivetNav /> */}
         <main className="flex flex-col gap-5 p-6">
           <Greeting name={USER_NAME} />
 

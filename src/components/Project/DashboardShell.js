@@ -7,8 +7,19 @@ import { useEffect, useState } from "react";
 export default function DashboardShell({ children }) {
     const [button, setbutton] = useState("")
 const path=usePathname()
+console.log(path)
 useEffect(() => {
-  setbutton(path=="/dashboard"? "New invoice":path=="/projects"? "New project":path=="/clients"? "Add client":path=="/reports"? "Export":path=="/invoices"? "New invoices":path=="/plans"? "Compare":"Share")
+ setbutton(
+  path === "/projects" ? "New project" :
+  path === "/clients" ? "Add client" :
+  path === "/reports" ? "Export" :
+  path === "/invoices" ? "New invoice" :
+  path === "/plans" ? "Compare" :
+  path === "/profile" ? "Share" :
+  path === "/dashboard" ? "New invoice" :
+  "New invoice"
+);
+ 
 
 
 }, [])
